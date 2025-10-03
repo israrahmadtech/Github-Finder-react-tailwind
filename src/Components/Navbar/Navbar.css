@@ -1,0 +1,26 @@
+
+header .logo{
+    position: relative;
+    z-index: 2;
+}
+header .logo::after{
+    content: '';
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    position: absolute;
+    border-radius: 50%;
+    top: 9px;
+    left: 9px;
+    z-index: -1;
+}
+
+header nav ul li a{
+    font-weight: bold;
+}
+header nav ul li a:hover{
+    color: lightblue;
+}
+header nav ul li a.active{
+    color: #6ba6ffff;
+}
